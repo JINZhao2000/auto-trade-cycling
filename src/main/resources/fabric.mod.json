@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "auto-trade-cycling",
+	"version": "${version}",
+	"name": "auto-trade-cycling",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/auto-trade-cycling/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"fr.ayy.client.AutotradecyclingClient"
+		]
+	},
+	"mixins": [
+		"auto-trade-cycling.mixins.json",
+		{
+			"config": "auto-trade-cycling.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"trade_cycling": "*"
+	}
+}
